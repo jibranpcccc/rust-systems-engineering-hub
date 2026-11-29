@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 26 Nov 2026 06:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:34:34 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/lowlevel Systems Architecture (Reddit)</title>
+      <link>https://www.reddit.com/r/lowlevel/</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#lowlevel-reddit-hub-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 08:34:34 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Focusing on assembly programming (x86_64, ARM64, RISC-V), CPU caches, cache-line alignment, and hardware-software boundaries.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/rust_gamedev Systems &amp; wgpu (Reddit)</title>
       <link>https://www.reddit.com/r/rust_gamedev/</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-gamedev-reddit-hub-2026-11-26</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261031-1-2026-10-31</guid>
       <pubDate>Sat, 31 Oct 2026 06:52:28 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community focused on Anthropic's Claude models, Sonnet coding workflows, artifacts, and long-context capabilities.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/PromptEngineering Elite (Reddit)</title>
-      <link>https://www.reddit.com/r/PromptEngineering/</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261029-1-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:00:31 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Systematic discussion of prompt architecture, few-shot conditioning, chain-of-thought methods, and agentic workflows.</description>
     </item>
   </channel>
 </rss>
