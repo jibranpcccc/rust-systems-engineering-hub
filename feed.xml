@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:34:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:13:40 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: r/ReverseEngineering Binary Analysis (Reddit)</title>
+      <link>https://www.reddit.com/r/ReverseEngineering/</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#reversing-reddit-hub-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:13:40 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Reverse engineering binaries, disassembly with Ghidra and IDA Pro, vulnerability triage, and firmware decompilation.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/lowlevel Systems Architecture (Reddit)</title>
       <link>https://www.reddit.com/r/lowlevel/</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#lowlevel-reddit-hub-2026-11-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261101-1-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 09:06:32 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community server discussing Claude API integrations, prompt techniques, and AI safety evaluations.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/ClaudeAI Anthropic Community (Reddit)</title>
-      <link>https://www.reddit.com/r/ClaudeAI/</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261031-1-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:52:28 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community focused on Anthropic's Claude models, Sonnet coding workflows, artifacts, and long-context capabilities.</description>
     </item>
   </channel>
 </rss>
