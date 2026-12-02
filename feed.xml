@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 07:13:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:07:21 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/linux Open Source Infrastructure (Reddit)</title>
+      <link>https://www.reddit.com/r/linux/</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#linux-reddit-hub-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 08:07:21 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: The broad Linux ecosystem, distribution internals, POSIX tooling, systemd daemons, and enterprise infrastructure deployments.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/ReverseEngineering Binary Analysis (Reddit)</title>
       <link>https://www.reddit.com/r/ReverseEngineering/</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#reversing-reddit-hub-2026-11-30</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261102-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:00:30 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community dedicated to building LLM applications with LangChain, LangSmith, and LangGraph agent architectures.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Anthropic Claude Discord (Discord)</title>
-      <link>https://discord.gg/anthropic</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261101-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:06:32 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community server discussing Claude API integrations, prompt techniques, and AI safety evaluations.</description>
     </item>
   </channel>
 </rss>
