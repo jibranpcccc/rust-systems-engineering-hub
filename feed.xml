@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 08:07:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:32:59 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/Zig Systems Programming (Reddit)</title>
+      <link>https://www.reddit.com/r/Zig/</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#zig-reddit-hub-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:32:59 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Discussion of the Zig language, compile-time code execution (comptime), manual memory allocators, and direct C translation.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/linux Open Source Infrastructure (Reddit)</title>
       <link>https://www.reddit.com/r/linux/</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#linux-reddit-hub-2026-12-02</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-github-20261103-1-2026-11-03</guid>
       <pubDate>Tue, 03 Nov 2026 06:00:31 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Official PyTorch open-source discussions on CUDA acceleration, model architectures, and compiler backends.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: LangChain Official Discord (Discord)</title>
-      <link>https://github.com/langchain-ai/langchain/discussions</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261102-1-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 06:00:30 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Community dedicated to building LLM applications with LangChain, LangSmith, and LangGraph agent architectures.</description>
     </item>
   </channel>
 </rss>
