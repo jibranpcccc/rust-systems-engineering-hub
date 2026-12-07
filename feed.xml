@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:32:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:30 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/golang Concurrency &amp; Systems (Reddit)</title>
+      <link>https://www.reddit.com/r/golang/</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#golang-reddit-hub-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:30 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Go systems programming, goroutine concurrency mechanics, high-throughput network daemons, and garbage collector tuning.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/Zig Systems Programming (Reddit)</title>
       <link>https://www.reddit.com/r/Zig/</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#zig-reddit-hub-2026-12-06</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-forum-20261104-1-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 06:00:36 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Official developer forum for troubleshooting OpenAI API endpoints, fine-tuning jobs, and function calling.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: PyTorch GitHub Discussions (GitHub)</title>
-      <link>https://discuss.pytorch.org</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-github-20261103-1-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 06:00:31 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Official PyTorch open-source discussions on CUDA acceleration, model architectures, and compiler backends.</description>
     </item>
   </channel>
 </rss>
