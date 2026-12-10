@@ -1,5 +1,24 @@
 [
   {
+    "id": "cpp-discord-guild",
+    "title": "Together C & C++ Developers Discord",
+    "platform": "Discord",
+    "category": "C++",
+    "memberCount": "50,000+ members",
+    "description": "One of the largest Discord communities for systems programmers, offering real-time code reviews, algorithm tips, and modern C++ help.",
+    "joinUrl": "https://discord.gg/cpp",
+    "tags": [
+      "cpp",
+      "c",
+      "discord",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "rust-community-discord",
     "title": "Rust Community Guild Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1347,24 +1366,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cpp-discord-guild",
-    "title": "Together C & C++ Developers Discord",
-    "platform": "Discord",
-    "category": "C++",
-    "memberCount": "50,000+ members",
-    "description": "One of the largest Discord communities for systems programmers, offering real-time code reviews, algorithm tips, and modern C++ help.",
-    "joinUrl": "https://discord.gg/cpp",
-    "tags": [
-      "cpp",
-      "c",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "embedded-discord-guild",
