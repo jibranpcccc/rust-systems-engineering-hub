@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 06:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:44:29 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: OSDev Bare-Metal Systems Discord (Discord)</title>
+      <link>https://discord.gg/osdev</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#osdev-discord-guild-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:44:29 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Active Discord for bare-metal kernel hackers, ACPI table parsing, memory management units (MMU), and bootloader development.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Embedded Systems Discord Community (Discord)</title>
       <link>https://discord.gg/embedded</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#embedded-discord-guild-2026-12-14</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261110-1-2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 06:00:32 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Tips, methodologies, writeups, and bounty program discussions for HackerOne and Bugcrowd researchers.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/ethicalhacking Community (Reddit)</title>
-      <link>https://www.reddit.com/r/ethicalhacking/</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261109-1-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 06:47:14 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Ethical hacking guides, Kali Linux tools, network reconnaissance, and offensive security learning resources.</description>
     </item>
   </channel>
 </rss>
