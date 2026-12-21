@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 08:44:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:50:41 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: WebAssembly Community Guild Discord (Discord)</title>
+      <link>https://discord.gg/webassembly</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#wasm-discord-guild-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:50:41 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Collaborative server focused on WASM runtimes, edge compute containers, WASI-threads, and high-performance polyglot compilation.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: OSDev Bare-Metal Systems Discord (Discord)</title>
       <link>https://discord.gg/osdev</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#osdev-discord-guild-2026-12-18</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261111-1-2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:30 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Official community for Hack The Box users tackling active CTF machines, forensic challenges, and Academy modules.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/bugbounty Hunters (Reddit)</title>
-      <link>https://www.reddit.com/r/bugbounty/</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-reddit-20261110-1-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:32 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Tips, methodologies, writeups, and bounty program discussions for HackerOne and Bugcrowd researchers.</description>
     </item>
   </channel>
 </rss>

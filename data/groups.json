@@ -1,5 +1,24 @@
 [
   {
+    "id": "wasm-discord-guild",
+    "title": "WebAssembly Community Guild Discord",
+    "platform": "Discord",
+    "category": "WebAssembly",
+    "memberCount": "12,000+ members",
+    "description": "Collaborative server focused on WASM runtimes, edge compute containers, WASI-threads, and high-performance polyglot compilation.",
+    "joinUrl": "https://discord.gg/webassembly",
+    "tags": [
+      "webassembly",
+      "wasm",
+      "discord",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "osdev-discord-guild",
     "title": "OSDev Bare-Metal Systems Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1404,24 +1423,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "wasm-discord-guild",
-    "title": "WebAssembly Community Guild Discord",
-    "platform": "Discord",
-    "category": "WebAssembly",
-    "memberCount": "12,000+ members",
-    "description": "Collaborative server focused on WASM runtimes, edge compute containers, WASI-threads, and high-performance polyglot compilation.",
-    "joinUrl": "https://discord.gg/webassembly",
-    "tags": [
-      "webassembly",
-      "wasm",
-      "discord",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "llvm-discord-guild",
