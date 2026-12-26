@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:19:01 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Bevy Engine Systems Discord (Discord)</title>
+      <link>https://discord.gg/bevy</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#bevy-engine-discord-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:19:01 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: The flagship community for Bevy, the data-driven ECS game engine built from scratch in Rust with multi-threaded schedules.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: LLVM Discourse Compiler Community (Forum)</title>
       <link>https://discourse.llvm.org</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#llvm-discord-guild-2026-12-22</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-telegram-20261116-1-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 07:17:30 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Immediate alerts on 0-day exploits, CVE disclosures, ransomware attacks, and critical enterprise patches.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: TryHackMe Official Discord (Discord)</title>
-      <link>https://discord.gg/tryhackme</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-discord-20261113-1-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:23:17 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Beginner and intermediate hands-on cybersecurity learning platform with active study groups and walkthrough support.</description>
     </item>
   </channel>
 </rss>
