@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:00:31 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Zig Language Official Community Discord (Discord)</title>
+      <link>https://discord.gg/zig</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#zig-discord-guild-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:31 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Real-time collaboration on Zig development, build.zig setups, C library integration, and robust low-level systems programming.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Bevy Engine Systems Discord (Discord)</title>
       <link>https://discord.gg/bevy</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#bevy-engine-discord-2026-12-26</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-telegram-20261117-1-2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 06:12:35 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Aggregated daily feeds of security advisories, GitHub proof-of-concepts, and defensive countermeasures.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Cyber Security News Alerts (Telegram)</title>
-      <link>https://t.me/cybersecurity_news</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-telegram-20261116-1-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 07:17:30 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Immediate alerts on 0-day exploits, CVE disclosures, ransomware attacks, and critical enterprise patches.</description>
     </item>
   </channel>
 </rss>
