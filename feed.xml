@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 06:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:35:38 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Tokio Async Rust Discord (Discord)</title>
+      <link>https://discord.gg/tokio</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#tokio-discord-guild-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:35:38 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Premier community for asynchronous network programming in Rust using Tokio, Axum, Tower middleware, and high-throughput sockets.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Zig Language Official Community Discord (Discord)</title>
       <link>https://discord.gg/zig</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#zig-discord-guild-2026-12-28</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-forum-20261118-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:28 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: Elite technical security forum sharing binary exploitation writeups, malware analysis, and hardware hacking.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: InfoSec Vulnerability Feeds (Telegram)</title>
-      <link>https://t.me/infosec_alerts</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-telegram-20261117-1-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 06:12:35 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Aggregated daily feeds of security advisories, GitHub proof-of-concepts, and defensive countermeasures.</description>
     </item>
   </channel>
 </rss>
