@@ -4,10 +4,17 @@
     <title>Rust &amp; Systems Programming Hub</title>
     <link>https://rust-systems-engineering-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:35:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:49:41 GMT</lastBuildDate>
     <atom:link href="https://rust-systems-engineering-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Rust Language Global Telegram Hub (Telegram)</title>
+      <link>https://t.me/rustlang</link>
+      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rustlang-telegram-global-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:49:41 GMT</pubDate>
+      <description>Newly verified community added to Rust &amp; Systems Programming Hub: International Telegram group sharing Rust releases, RFC proposals, crate benchmarks, and community tutorials.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tokio Async Rust Discord (Discord)</title>
       <link>https://discord.gg/tokio</link>
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#tokio-discord-guild-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-reddit-hub-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:21:20 GMT</pubDate>
       <description>Newly verified community added to Rust &amp; Systems Programming Hub: The definitive Reddit community for Rustaceans, featuring crate announcements, borrow checker patterns, and compiler discussions.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: 0x00sec Hacking Community (Forum)</title>
-      <link>https://0x00sec.org</link>
-      <guid isPermaLink="false">https://rust-systems-engineering-hub.netlify.app/#rust-systems-engineering-hub-forum-20261118-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:28 GMT</pubDate>
-      <description>Newly verified community added to Rust &amp; Systems Programming Hub: Elite technical security forum sharing binary exploitation writeups, malware analysis, and hardware hacking.</description>
     </item>
   </channel>
 </rss>
