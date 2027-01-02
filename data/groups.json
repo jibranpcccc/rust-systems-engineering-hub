@@ -1,5 +1,24 @@
 [
   {
+    "id": "systems-programming-telegram",
+    "title": "Systems Programming Telegram Channel",
+    "platform": "Telegram",
+    "category": "Low-Level",
+    "memberCount": "15,000+ members",
+    "description": "Technical channel dedicated to low-level software architecture, memory hierarchies, OS internals, and pointer safety.",
+    "joinUrl": "https://t.me/systems_programming",
+    "tags": [
+      "systems",
+      "telegram",
+      "low-level",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "rustlang-telegram-global",
     "title": "Rust Language Global Telegram Hub",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1518,24 +1537,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "systems-programming-telegram",
-    "title": "Systems Programming Telegram Channel",
-    "platform": "Telegram",
-    "category": "Low-Level",
-    "memberCount": "15,000+ members",
-    "description": "Technical channel dedicated to low-level software architecture, memory hierarchies, OS internals, and pointer safety.",
-    "joinUrl": "https://t.me/systems_programming",
-    "tags": [
-      "systems",
-      "telegram",
-      "low-level",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "embedded-telegram-hub",
